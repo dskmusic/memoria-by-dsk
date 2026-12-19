@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-19
+### Added
+- The factory presets are now exposed to the host as programs: DAWs and bridges (e.g. 32to64) can list and select them, and the chosen preset is remembered by the host. Nothing changes inside the plugin's own preset browser.
+
 ## [1.1.0] - 2026-11-24
 ### Added
 - Seven new song styles (20 in all): Christmas (sleigh-bell oom-pah, sometimes a carol in 3/4), Gospel, Impressionist (washes held by the pedal),

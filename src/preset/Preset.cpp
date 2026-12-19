@@ -151,6 +151,7 @@ void Preset::applyTo (MemoriaProcessor& proc) const
     proc.beginPresetSwitch();
     for (int i = 0; i < P::numParams; ++i) proc.setParamPlain (i, params[(size_t) i]);
     proc.currentMeta = meta;
+    proc.syncProgramFromMeta();
 }
 
 float Preset::similarity (const Preset& o) const
